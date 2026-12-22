@@ -1,6 +1,6 @@
 # Hi there, I'm Igor Sobol 👋
 
-**English** · [Deutsch](https://github.com/IgorSobol/IgorSobol/blob/main/README.de.md) · [Українська](https://github.com/IgorSobol/IgorSobol/blob/main/README.uk.md) · [Русский](https://github.com/IgorSobol/IgorSobol/blob/main/README.ru.md)
+**English** · [Deutsch](https://github.com/IgorSobol/IgorSobol/blob/HEAD/README.de.md) · [Українська](https://github.com/IgorSobol/IgorSobol/blob/HEAD/README.uk.md) · [Русский](https://github.com/IgorSobol/IgorSobol/blob/HEAD/README.ru.md)
 
 Senior Frontend Developer • Vue 3 • TypeScript • Accessibility (A11y) • Design Systems
 
