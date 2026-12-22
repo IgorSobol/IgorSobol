@@ -1,12 +1,16 @@
-## Hi there, I'm Igor Sobol 👋
-Senior Frontend Developer • Vue.js • Accessibility (A11y) • Design Systems
+# Hi there, I'm Igor Sobol 👋
 
-I build reliable, accessible interfaces with strong UX and clean architecture.  
+**English** · [Deutsch](https://github.com/IgorSobol/IgorSobol/blob/main/README.de.md) · [Українська](https://github.com/IgorSobol/IgorSobol/blob/main/README.uk.md) · [Русский](https://github.com/IgorSobol/IgorSobol/blob/main/README.ru.md)
+
+Senior Frontend Developer • Vue 3 • TypeScript • Accessibility (A11y) • Design Systems
+
+I build reliable, accessible interfaces with strong UX and clean architecture.
 Focused on real-world delivery: performance, maintainability, and inclusive UI.
 
 ---
 
-### ✨ What I focus on
+## ✨ What I focus on
+
 - Accessibility-first UI (WCAG-minded, keyboard & screen reader friendly)
 - Vue 3 + TypeScript architecture (composition patterns, scalability)
 - UI consistency (design systems, tokens, reusable components)
@@ -14,42 +18,10 @@ Focused on real-world delivery: performance, maintainability, and inclusive UI.
 
 ---
 
-### 🔥 Contribution Streak
-![GitHub Streak](https://streak-stats.demolab.com?user=IgorSobol&theme=tokyonight)
+## 🔥 Contribution streak
 
----
-
-### 📈 Activity
-<p align="left">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IgorSobol&theme=github-compact" />
-</p>
-
-<!-- -&#45;&#45;-->
-
-<!--### 🧰 Stack (core)-->
-<!-- - Frontend: Vue 3, TypeScript, Vite-->
-<!-- - UI: component-driven approach, design systems, tokens, A11y-->
-<!-- - Quality: Playwright (E2E), unit testing where it matters, CI-friendly workflows-->
-
-<!-- -&#45;&#45;-->
-
-<!--### ✅ A11y mindset (what I ship)-->
-<!-- - Keyboard-first navigation-->
-<!-- - Clear focus states and logical focus order-->
-<!-- - Semantic HTML + ARIA only when needed-->
-<!-- - Consistent labels, errors, announcements-->
-<!-- - Accessible dialogs, forms, and complex components (sliders, tabs, step flows)-->
-
-<!-- -&#45;&#45;-->
-
-<!--### 📌 Featured work-->
-<!-- - **Accessible components** — buttons, inputs, dialogs, notifications, step flows-->
-<!-- - **Analytics architecture** — strategy/builder style event pipelines (frontend)-->
-<!-- - **A11y guidelines repo** — practical rules + good/bad examples + testing notes-->
-
-<!-- -&#45;&#45;-->
-
-<!--### 🔖 Now-->
-<!-- - Building scalable Vue 3 apps-->
-<!-- - Improving A11y in real products-->
-<!-- - Growing system design thinking for frontend-->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=IgorSobol&theme=tokyonight">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=IgorSobol&theme=default">
+  <img alt="GitHub contribution streak for IgorSobol" src="https://streak-stats.demolab.com?user=IgorSobol&theme=tokyonight">
+</picture>
